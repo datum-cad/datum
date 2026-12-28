@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Make STEP and STL files of mechanical parts and assemblies from a description, with a parts list of what to make and what to buy.",
   "author": {
-    "name": "Datum",
+    "name": "Datum CAD",
     "email": "prosser@datum-cad.com",
     "url": "https://datum-cad.com/"
   },
@@ -23,5 +23,6 @@
   ],
   "logo": "logo.png",
   "mcpServers": "./.mcp.json",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://datum-cad.com/privacy"
 }
