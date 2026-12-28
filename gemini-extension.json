@@ -1,0 +1,10 @@
+{
+  "name": "datum-cad",
+  "version": "1.0.0",
+  "description": "Make STEP and STL files of mechanical parts and assemblies from a description, with a parts list of what to make and what to buy.",
+  "mcpServers": {
+    "datum": {
+      "httpUrl": "https://datum-cad.com/agent/connector"
+    }
+  }
+}

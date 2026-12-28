@@ -1,0 +1,14 @@
+{
+  "name": "datum",
+  "owner": {
+    "name": "Datum",
+    "email": "prosser@datum-cad.com"
+  },
+  "plugins": [
+    {
+      "name": "datum-cad",
+      "source": "./",
+      "description": "Make STEP and STL files of mechanical parts and assemblies from a description, with a parts list of what to make and what to buy."
+    }
+  ]
+}

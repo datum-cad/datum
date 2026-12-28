@@ -1,0 +1,27 @@
+{
+  "name": "datum-cad",
+  "displayName": "Datum CAD",
+  "version": "1.0.0",
+  "description": "Make STEP and STL files of mechanical parts and assemblies from a description, with a parts list of what to make and what to buy.",
+  "author": {
+    "name": "Datum",
+    "email": "prosser@datum-cad.com",
+    "url": "https://datum-cad.com/"
+  },
+  "homepage": "https://datum-cad.com/",
+  "repository": "https://github.com/datum-cad/datum",
+  "license": "MIT",
+  "keywords": [
+    "cad",
+    "step",
+    "stl",
+    "text-to-cad",
+    "3d-printing",
+    "mechanical",
+    "bom",
+    "hardware"
+  ],
+  "logo": "logo.png",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
