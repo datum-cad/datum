@@ -1,6 +1,6 @@
-# Datum CAD
+# Datum CAD: a CAD tool for AI agents
 
-Text to STEP for AI agents. Describe a part; get a checked CAD model, STEP and STL files, and a parts list that says what to make and what to buy. No account or API key.
+CAD MCP server and agent skill. Text to STEP and STL, including 3D printable brackets, mounts and enclosures. Describe a part; get a checked CAD model, STEP and STL files, and a parts list that says what to make and what to buy. No account or API key.
 
 | Agent | Install |
 |---|---|
